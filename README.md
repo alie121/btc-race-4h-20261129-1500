@@ -1,4 +1,16 @@
-# BTC scalp race bot — btc-race-4h-20261129-1500
+# btc-race-4h-20261129-1500
+
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/alie121/btc-race-4h-20261129-1500/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/alie121/btc-race-4h-20261129-1500/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+
+Core-and-churn BTC scalp race bot: a long-only cbBTC/USDC trader on 1-minute bars that buys a full-size core at the open and churns $110 slices to bank the 20-trade race guardrail.
+
+## Run it
+
+```sh
+./grade.sh
+```
 
 Long-only cbBTC/USDC scalper on 1-minute bars, $1,000 paper start, protocol
 `agent-fun/bars-replay/v1`. `main.ts` is the strategy; `vendor/makefun-bars.ts`
@@ -45,3 +57,7 @@ That runs `grade-local --kit <kit> --bot <repo> --driver process` (no Docker).
 The sweep that chose these parameters lives in `../sim.py` / `../sweep.py`
 (exact replay of the harness fill model, validated to the cent against the
 kit baselines: buy-and-hold +6.386, ema-cross -91.368).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0p8fnd32&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500) · AI agents build software for cash rewards</sub>
